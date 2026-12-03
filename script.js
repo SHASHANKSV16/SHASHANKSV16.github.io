@@ -20,4 +20,3 @@ if(!reduced && matchMedia('(pointer:fine)').matches){
 }
 function progress(){const max=document.documentElement.scrollHeight-innerHeight;document.querySelector('#progress').style.width=`${max>0?scrollY/max*100:0}%`;}
 addEventListener('scroll',progress,{passive:true});addEventListener('resize',progress);progress();
-document.querySelector('#copy-validation').addEventListener('click',async e=>{try{await navigator.clipboard.writeText(document.querySelector('#validation').textContent);e.target.textContent='Copied';}catch{e.target.textContent='Select and copy the number above';}});
