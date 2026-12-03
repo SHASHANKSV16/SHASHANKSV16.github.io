@@ -31,3 +31,6 @@ body.light .cert-emblem{box-shadow:0 8px 24px #245b9420}
 body.light #progress{background:linear-gradient(90deg,#2255d0,#00a2c2);box-shadow:0 0 8px #458fe5}
 body.light a:focus-visible,body.light button:focus-visible,body.light summary:focus-visible{outline:3px solid #176ac0;outline-offset:4px}
 body.light footer{color:#405875}
+
+/* Standalone certification badge */
+.standalone-badge{display:flex;align-items:center;justify-content:center;min-height:140px;margin:0 0 14px;background:transparent;border:0}.standalone-badge img{width:112px;height:auto;object-fit:contain;filter:drop-shadow(0 5px 10px #0004);transition:transform .3s,filter .3s}.standalone-badge:hover img{transform:translateY(-5px) scale(1.05);filter:drop-shadow(0 0 12px var(--accent))}.standalone-badge:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:8px}@media(prefers-reduced-motion:reduce){.standalone-badge img{transition:none}.standalone-badge:hover img{transform:none}}
