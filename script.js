@@ -20,3 +20,5 @@ if(!reduced && matchMedia('(pointer:fine)').matches){
 }
 function progress(){const max=document.documentElement.scrollHeight-innerHeight;document.querySelector('#progress').style.width=`${max>0?scrollY/max*100:0}%`;}
 addEventListener('scroll',progress,{passive:true});addEventListener('resize',progress);progress();
+// Cinematic scene parallax, with the portrait itself free of scanning effects.
+if(!reduced && matchMedia('(pointer:fine)').matches){const hero=document.querySelector('.hero');hero.addEventListener('pointermove',e=>{const b=hero.getBoundingClientRect();holo.style.setProperty('--scene-x',`${((e.clientX-b.left)/b.width-.5)*18}px`);holo.style.setProperty('--scene-y',`${((e.clientY-b.top)/b.height-.5)*12}px`)});hero.addEventListener('pointerleave',()=>{holo.style.setProperty('--scene-x','0px');holo.style.setProperty('--scene-y','0px')});}
